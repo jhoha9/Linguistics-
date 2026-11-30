@@ -1,0 +1,108 @@
+{
+  "examples": [
+    {
+      "dobla": "sepab cuvuhe",
+      "english": "The girl is talking"
+    },
+    {
+      "dobla": "qaknilt postola",
+      "english": "The postman is waiting"
+    },
+    {
+      "dobla": "sedalq dreqele",
+      "english": "The actress is leaving"
+    },
+    {
+      "dobla": "qapab nabaza",
+      "english": "The rooster is talking"
+    },
+    {
+      "dobla": "igrak plazayi",
+      "english": "The door creaks"
+    },
+    {
+      "dobla": "sekniltit nabazaze",
+      "english": "The hens are waiting"
+    },
+    {
+      "dobla": "iterbeb namakaki",
+      "english": "The letters are burning"
+    },
+    {
+      "dobla": "sebnurt postole",
+      "english": "The postwoman comes"
+    },
+    {
+      "dobla": "qatlab dreqela",
+      "english": "The actor is crying"
+    },
+    {
+      "dobla": "qaplintit cuvuhuha",
+      "english": "The boys are shivering"
+    },
+    {
+      "dobla": "qatlabab guntulula",
+      "english": "The waiters are crying"
+    },
+    {
+      "dobla": "sebeknilt dreqele",
+      "english": "The actress was waiting"
+    },
+    {
+      "dobla": "postolaq iqataq namaki",
+      "english": "The postman sees the letter"
+    },
+    {
+      "dobla": "cuvuhes ibendes gadapi",
+      "english": "The girl is reading the book"
+    },
+    {
+      "dobla": "nabazazes qaknides cuvuha",
+      "english": "The hens are watching the boy"
+    },
+    {
+      "dobla": "cuvuhuhes qabelubes postola",
+      "english": "The girls heard the postman"
+    },
+    {
+      "dobla": "postoles selububes guntulule",
+      "english": "The postwoman hears the waitresses"
+    },
+    {
+      "dobla": "cuvuhaq ibeguntutaq gadapapi",
+      "english": "The boy wrote the books"
+    },
+    {
+      "dobla": "cuvuhaq iknidaq terbynamaki",
+      "english": "The boy watches the burning letter"
+    },
+    {
+      "dobla": "dreqeles ibeblutes grakyplazayi",
+      "english": "The actress opened the creaking door"
+    },
+    {
+      "dobla": "plintycuvuhuhes ibebendedes gadapapi",
+      "english": "The shivering girls were reading the books"
+    },
+    {
+      "dobla": "kniltynabazazaq qabeqatataq tlabyguntulula",
+      "english": "The waiting roosters saw the crying waiters"
+    },
+    {
+      "dobla": "postolaq ipurlaq cuvuhaz guntazynamaki",
+      "english": "The postman likes the letter that the boy writes"
+    },
+    {
+      "dobla": "cuvuhuhes qalububes dreqelelez knidezynabazaza",
+      "english": "The girls hear the roosters that the actress watches."
+    },
+    {
+      "dobla": "dalqyguntulaq sebeqataq vobokaz qredazycuvuhe",
+      "english": "The leaving waiter saw the girl that the bull is licking"
+    },
+    {
+      "dobla": "vobokez purlezypostololes ibebendes cuvuhuhaz guntazygadapi",
+      "english": "The postwomen that the cow likes was reading the book the boys wrote"
+    }
+  ]
+}
